@@ -1,0 +1,49 @@
+[03:07:03] [INFO] Git hash:                                         logger.py:67
+           44869d3ec4edeaac52d2687946c20d9bdc7bbc71                             
+           [INFO] Compiling native code..                           logger.py:67
+──────────────────────────────── Load Datasets ─────────────────────────────────
+[03:07:08] [INFO] 📷 EXIF: No exposure data found in 185 images     logger.py:67
+Load Dataset (train) ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% :: 🕒 Elapsed 0:00:00
+
+Load Dataset (val) ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% :: 🕒 Elapsed 0:00:00
+
+─────────────────────────────── Initialize Model ───────────────────────────────
+Using /home/ray/.cache/torch_extensions/py311_cu118 as PyTorch extensions root...
+Detected CUDA files, patching ldflags
+Emitting ninja build file /home/ray/.cache/torch_extensions/py311_cu118/lib3dgut_cc/build.ninja...
+Building extension module lib3dgut_cc...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+ninja: no work to do.
+Loading extension module lib3dgut_cc...
+Using /home/ray/.cache/torch_extensions/py311_cu118 as PyTorch extensions root...
+Detected CUDA files, patching ldflags
+Emitting ninja build file /home/ray/.cache/torch_extensions/py311_cu118/lib_mcmc_cc/build.ninja...
+Building extension module lib_mcmc_cc...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+ninja: no work to do.
+Loading extension module lib_mcmc_cc...
+[03:07:13] [INFO] 🔆 Using MCMC strategy                            logger.py:67
+──────────────────────── Setup Model Weights & Training ────────────────────────
+[03:07:14] [INFO] 🤸 Loading a pretrained checkpoint from           logger.py:67
+           /home/ray/default/runs/garden_3dgut_mcmc_30k/garden-2303             
+           _015823/ckpt_last.pt!                                                
+[03:07:15] [INFO] 🔆 Using Adam optimizer                           logger.py:67
+           [INFO] 📊 Training logs & will be saved to:              logger.py:67
+           /home/ray/default/runs/garden_export_only/garden-2303_03             
+           0715                                                                 
+──────────────────────────────── Training 3DGUT ────────────────────────────────
+
+                 🎊 Training Statistics                 
+┏━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┓
+┃ n_steps ┃ n_epochs ┃ training_time ┃ iteration_speed ┃
+┡━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━┩
+│ 30000   │ 187      │ 1.09 s        │ 27543.56 it/s   │
+└─────────┴──────────┴───────────────┴─────────────────┘
+─────────────────────────────── Exporting Models ───────────────────────────────
+[03:07:16] [INFO] exporting ply file to                             logger.py:67
+           /home/ray/default/runs/exports/garden_30k_export.ply...              
+Warning: in _ReportErrors at line 3315 of /opt/USD/pxr/usd/usd/stage.cpp -- In </World/gaussians>: Could not open asset @gaussians.usdc@ for reference introduced by @anon:0x639ba0af6900:tmp.usda@</World/gaussians>. (recomposing stage on stage @anon:0x639ba0af6900:tmp.usda@ <0x639bbf143be0>)
+[03:07:29] [INFO] 💾 Saved checkpoint to:                           logger.py:67
+           "/home/ray/default/runs/garden_export_only/garden-2303_0             
+           30715/ckpt_last.pt"                                                  
+           [INFO] 🥳 Training Complete.                             logger.py:67
