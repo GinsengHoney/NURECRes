@@ -1,0 +1,557 @@
+fatal: not a git repository (or any of the parent directories): .git
+[05:53:19] [INFO] Git hash: Unknown                                 logger.py:67
+           [INFO] Compiling native code..                           logger.py:67
+──────────────────────────────── Load Datasets ─────────────────────────────────
+[05:53:25] [INFO] 📷 EXIF: No exposure data found in 13 images      logger.py:67
+Load Dataset (train) ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% :: 🕒 Elapsed 0:00:00
+
+Load Dataset (val) ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% :: 🕒 Elapsed 0:00:00
+
+─────────────────────────────── Initialize Model ───────────────────────────────
+Using /home/ray/.cache/torch_extensions/py311_cu118 as PyTorch extensions root...
+Detected CUDA files, patching ldflags
+Emitting ninja build file /home/ray/.cache/torch_extensions/py311_cu118/lib3dgut_cc/build.ninja...
+Building extension module lib3dgut_cc...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+ninja: no work to do.
+Loading extension module lib3dgut_cc...
+Using /home/ray/.cache/torch_extensions/py311_cu118 as PyTorch extensions root...
+Detected CUDA files, patching ldflags
+Emitting ninja build file /home/ray/.cache/torch_extensions/py311_cu118/lib_mcmc_cc/build.ninja...
+Building extension module lib_mcmc_cc...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+ninja: no work to do.
+Loading extension module lib_mcmc_cc...
+[05:53:26] [INFO] 🔆 Using MCMC strategy                            logger.py:67
+──────────────────────── Setup Model Weights & Training ────────────────────────
+[05:53:28] [INFO] 🤸 Initiating new 3dgrut training..               logger.py:67
+           [INFO] Found 15388 colmap points                         logger.py:67
+           [INFO] 🔆 Using Adam optimizer                           logger.py:67
+           [INFO] 🔆 Using Adam optimizer                           logger.py:67
+           [INFO] 📊 Training logs & will be saved to:              logger.py:67
+           /home/ray/default/runs/data2_roomimages_3dgut_mcmc/roomi             
+           mages_colmap_ready-2303_055328                                       
+──────────────────────────────── Training 3DGUT ────────────────────────────────
+[05:53:34] [INFO] Relocated 1281 (8.32%) gaussians                  logger.py:67
+           [INFO] Added 769 (5.00%) gaussians                       logger.py:67
+[05:53:35] [INFO] Relocated 719 (4.45%) gaussians                   logger.py:67
+           [INFO] Added 807 (4.99%) gaussians                       logger.py:67
+[05:53:36] [INFO] Relocated 802 (4.73%) gaussians                   logger.py:67
+           [INFO] Added 848 (5.00%) gaussians                       logger.py:67
+[05:53:37] [INFO] Relocated 809 (4.54%) gaussians                   logger.py:67
+           [INFO] Added 890 (5.00%) gaussians                       logger.py:67
+[05:53:38] [INFO] Relocated 798 (4.27%) gaussians                   logger.py:67
+           [INFO] Added 935 (5.00%) gaussians                       logger.py:67
+[05:53:39] [INFO] Relocated 806 (4.10%) gaussians                   logger.py:67
+           [INFO] Added 981 (5.00%) gaussians                       logger.py:67
+[05:53:40] [INFO] Relocated 729 (3.54%) gaussians                   logger.py:67
+           [INFO] Added 1030 (5.00%) gaussians                      logger.py:67
+[05:53:41] [INFO] Relocated 828 (3.82%) gaussians                   logger.py:67
+           [INFO] Added 1082 (5.00%) gaussians                      logger.py:67
+[05:53:42] [INFO] Relocated 850 (3.74%) gaussians                   logger.py:67
+           [INFO] Added 1136 (5.00%) gaussians                      logger.py:67
+[05:53:44] [INFO] Relocated 877 (3.67%) gaussians                   logger.py:67
+           [INFO] Added 1193 (5.00%) gaussians                      logger.py:67
+[05:53:45] [INFO] Relocated 968 (3.86%) gaussians                   logger.py:67
+           [INFO] Added 1252 (5.00%) gaussians                      logger.py:67
+[05:53:46] [INFO] Relocated 966 (3.67%) gaussians                   logger.py:67
+           [INFO] Added 1315 (5.00%) gaussians                      logger.py:67
+[05:53:47] [INFO] Relocated 996 (3.61%) gaussians                   logger.py:67
+           [INFO] Added 1381 (5.00%) gaussians                      logger.py:67
+[05:53:48] [INFO] Relocated 1066 (3.67%) gaussians                  logger.py:67
+           [INFO] Added 1450 (5.00%) gaussians                      logger.py:67
+[05:53:49] [INFO] Relocated 1152 (3.78%) gaussians                  logger.py:67
+           [INFO] Added 1522 (5.00%) gaussians                      logger.py:67
+[05:53:50] [INFO] Relocated 1199 (3.75%) gaussians                  logger.py:67
+           [INFO] Added 1598 (5.00%) gaussians                      logger.py:67
+[05:53:51] [INFO] Relocated 1426 (4.25%) gaussians                  logger.py:67
+           [INFO] Added 1678 (5.00%) gaussians                      logger.py:67
+[05:53:52] [INFO] Relocated 1577 (4.47%) gaussians                  logger.py:67
+           [INFO] Added 1762 (5.00%) gaussians                      logger.py:67
+[05:53:53] [INFO] Relocated 1631 (4.41%) gaussians                  logger.py:67
+           [INFO] Added 1850 (5.00%) gaussians                      logger.py:67
+[05:53:55] [INFO] Relocated 1803 (4.64%) gaussians                  logger.py:67
+           [INFO] Added 1943 (5.00%) gaussians                      logger.py:67
+[05:53:56] [INFO] Relocated 1866 (4.57%) gaussians                  logger.py:67
+           [INFO] Added 2040 (5.00%) gaussians                      logger.py:67
+[05:53:57] [INFO] Relocated 1875 (4.38%) gaussians                  logger.py:67
+           [INFO] Added 2142 (5.00%) gaussians                      logger.py:67
+[05:53:58] [INFO] Relocated 2196 (4.88%) gaussians                  logger.py:67
+           [INFO] Added 2249 (5.00%) gaussians                      logger.py:67
+[05:53:59] [INFO] Relocated 2423 (5.13%) gaussians                  logger.py:67
+           [INFO] Added 2362 (5.00%) gaussians                      logger.py:67
+[05:54:00] [INFO] Relocated 2559 (5.16%) gaussians                  logger.py:67
+           [INFO] Added 2480 (5.00%) gaussians                      logger.py:67
+[05:54:01] [INFO] Relocated 2574 (4.94%) gaussians                  logger.py:67
+           [INFO] Added 2604 (5.00%) gaussians                      logger.py:67
+[05:54:03] [INFO] Relocated 2669 (4.88%) gaussians                  logger.py:67
+           [INFO] Added 2734 (5.00%) gaussians                      logger.py:67
+[05:54:04] [INFO] Relocated 2902 (5.05%) gaussians                  logger.py:67
+           [INFO] Added 2871 (5.00%) gaussians                      logger.py:67
+[05:54:06] [INFO] Relocated 3045 (5.05%) gaussians                  logger.py:67
+           [INFO] Added 3014 (5.00%) gaussians                      logger.py:67
+[05:54:08] [INFO] Relocated 3080 (4.87%) gaussians                  logger.py:67
+           [INFO] Added 3165 (5.00%) gaussians                      logger.py:67
+[05:54:10] [INFO] Relocated 3540 (5.33%) gaussians                  logger.py:67
+           [INFO] Added 3323 (5.00%) gaussians                      logger.py:67
+[05:54:11] [INFO] Relocated 3656 (5.24%) gaussians                  logger.py:67
+           [INFO] Added 3489 (5.00%) gaussians                      logger.py:67
+[05:54:14] [INFO] Relocated 3954 (5.40%) gaussians                  logger.py:67
+           [INFO] Added 3664 (5.00%) gaussians                      logger.py:67
+[05:54:15] [INFO] Relocated 4267 (5.55%) gaussians                  logger.py:67
+           [INFO] Added 3847 (5.00%) gaussians                      logger.py:67
+[05:54:17] [INFO] Relocated 4470 (5.53%) gaussians                  logger.py:67
+           [INFO] Added 4039 (5.00%) gaussians                      logger.py:67
+[05:54:19] [INFO] Relocated 4632 (5.46%) gaussians                  logger.py:67
+           [INFO] Added 4241 (5.00%) gaussians                      logger.py:67
+[05:54:20] [INFO] Relocated 5090 (5.71%) gaussians                  logger.py:67
+           [INFO] Added 4453 (5.00%) gaussians                      logger.py:67
+[05:54:22] [INFO] Relocated 5904 (6.31%) gaussians                  logger.py:67
+           [INFO] Added 4676 (5.00%) gaussians                      logger.py:67
+[05:54:24] [INFO] Relocated 5711 (5.82%) gaussians                  logger.py:67
+           [INFO] Added 4910 (5.00%) gaussians                      logger.py:67
+[05:54:26] [INFO] Relocated 6037 (5.85%) gaussians                  logger.py:67
+           [INFO] Added 5155 (5.00%) gaussians                      logger.py:67
+[05:54:28] [INFO] Relocated 6357 (5.87%) gaussians                  logger.py:67
+           [INFO] Added 5413 (5.00%) gaussians                      logger.py:67
+[05:54:30] [INFO] Relocated 6499 (5.72%) gaussians                  logger.py:67
+           [INFO] Added 5684 (5.00%) gaussians                      logger.py:67
+[05:54:32] [INFO] Relocated 6866 (5.75%) gaussians                  logger.py:67
+           [INFO] Added 5968 (5.00%) gaussians                      logger.py:67
+[05:54:33] [INFO] Relocated 7516 (6.00%) gaussians                  logger.py:67
+           [INFO] Added 6266 (5.00%) gaussians                      logger.py:67
+[05:54:35] [INFO] Relocated 7929 (6.03%) gaussians                  logger.py:67
+           [INFO] Added 6579 (5.00%) gaussians                      logger.py:67
+[05:54:37] [INFO] Relocated 8282 (5.99%) gaussians                  logger.py:67
+           [INFO] Added 6908 (5.00%) gaussians                      logger.py:67
+[05:54:39] [INFO] Relocated 9321 (6.42%) gaussians                  logger.py:67
+           [INFO] Added 7254 (5.00%) gaussians                      logger.py:67
+[05:54:41] [INFO] Relocated 9268 (6.08%) gaussians                  logger.py:67
+           [INFO] Added 7617 (5.00%) gaussians                      logger.py:67
+[05:54:44] [INFO] Relocated 10264 (6.42%) gaussians                 logger.py:67
+           [INFO] Added 7997 (5.00%) gaussians                      logger.py:67
+[05:54:46] [INFO] Relocated 10481 (6.24%) gaussians                 logger.py:67
+           [INFO] Added 8397 (5.00%) gaussians                      logger.py:67
+[05:54:48] [INFO] Relocated 11001 (6.24%) gaussians                 logger.py:67
+           [INFO] Added 8817 (5.00%) gaussians                      logger.py:67
+[05:54:50] [INFO] Relocated 11920 (6.44%) gaussians                 logger.py:67
+           [INFO] Added 9258 (5.00%) gaussians                      logger.py:67
+[05:54:53] [INFO] Relocated 12089 (6.22%) gaussians                 logger.py:67
+           [INFO] Added 9721 (5.00%) gaussians                      logger.py:67
+[05:54:55] [INFO] Relocated 12994 (6.37%) gaussians                 logger.py:67
+           [INFO] Added 10207 (5.00%) gaussians                     logger.py:67
+[05:54:57] [INFO] Relocated 13433 (6.27%) gaussians                 logger.py:67
+           [INFO] Added 10717 (5.00%) gaussians                     logger.py:67
+[05:54:59] [INFO] Relocated 14590 (6.48%) gaussians                 logger.py:67
+           [INFO] Added 11253 (5.00%) gaussians                     logger.py:67
+[05:55:01] [INFO] Relocated 15589 (6.60%) gaussians                 logger.py:67
+           [INFO] Added 11816 (5.00%) gaussians                     logger.py:67
+[05:55:03] [INFO] Relocated 17200 (6.93%) gaussians                 logger.py:67
+           [INFO] Added 12407 (5.00%) gaussians                     logger.py:67
+[05:55:06] [INFO] Relocated 17940 (6.89%) gaussians                 logger.py:67
+           [INFO] Added 13027 (5.00%) gaussians                     logger.py:67
+[05:55:08] [INFO] Relocated 18773 (6.86%) gaussians                 logger.py:67
+           [INFO] Added 13678 (5.00%) gaussians                     logger.py:67
+[05:55:10] [INFO] Relocated 20371 (7.09%) gaussians                 logger.py:67
+           [INFO] Added 14362 (5.00%) gaussians                     logger.py:67
+[05:55:12] [INFO] Relocated 21402 (7.10%) gaussians                 logger.py:67
+           [INFO] Added 15080 (5.00%) gaussians                     logger.py:67
+[05:55:14] [INFO] Relocated 21926 (6.92%) gaussians                 logger.py:67
+           [INFO] Added 15834 (5.00%) gaussians                     logger.py:67
+[05:55:17] [INFO] Relocated 23232 (6.99%) gaussians                 logger.py:67
+           [INFO] Added 16626 (5.00%) gaussians                     logger.py:67
+[05:55:19] [INFO] 💾 Saved checkpoint to:                           logger.py:67
+           "/home/ray/default/runs/data2_roomimages_3dgut_mcmc/room             
+           images_colmap_ready-2303_055328/ours_7000/ckpt_7000.pt"              
+           [INFO] Relocated 24569 (7.04%) gaussians                 logger.py:67
+           [INFO] Added 17457 (5.00%) gaussians                     logger.py:67
+[05:55:22] [INFO] Relocated 27096 (7.39%) gaussians                 logger.py:67
+           [INFO] Added 18330 (5.00%) gaussians                     logger.py:67
+[05:55:24] [INFO] Relocated 28179 (7.32%) gaussians                 logger.py:67
+           [INFO] Added 19247 (5.00%) gaussians                     logger.py:67
+[05:55:27] [INFO] Relocated 29562 (7.31%) gaussians                 logger.py:67
+           [INFO] Added 20209 (5.00%) gaussians                     logger.py:67
+[05:55:30] [INFO] Relocated 30698 (7.23%) gaussians                 logger.py:67
+           [INFO] Added 21219 (5.00%) gaussians                     logger.py:67
+[05:55:32] [INFO] Relocated 33805 (7.59%) gaussians                 logger.py:67
+           [INFO] Added 22280 (5.00%) gaussians                     logger.py:67
+[05:55:35] [INFO] Relocated 36338 (7.77%) gaussians                 logger.py:67
+           [INFO] Added 23394 (5.00%) gaussians                     logger.py:67
+[05:55:38] [INFO] Relocated 36271 (7.38%) gaussians                 logger.py:67
+           [INFO] Added 24564 (5.00%) gaussians                     logger.py:67
+[05:55:41] [INFO] Relocated 39024 (7.56%) gaussians                 logger.py:67
+           [INFO] Added 25792 (5.00%) gaussians                     logger.py:67
+[05:55:44] [INFO] Relocated 41459 (7.65%) gaussians                 logger.py:67
+           [INFO] Added 27082 (5.00%) gaussians                     logger.py:67
+[05:55:47] [INFO] Relocated 45077 (7.93%) gaussians                 logger.py:67
+           [INFO] Added 28436 (5.00%) gaussians                     logger.py:67
+[05:55:51] [INFO] Relocated 49000 (8.21%) gaussians                 logger.py:67
+           [INFO] Added 29858 (5.00%) gaussians                     logger.py:67
+[05:55:54] [INFO] Relocated 49218 (7.85%) gaussians                 logger.py:67
+           [INFO] Added 31351 (5.00%) gaussians                     logger.py:67
+[05:55:57] [INFO] Relocated 52650 (8.00%) gaussians                 logger.py:67
+           [INFO] Added 32918 (5.00%) gaussians                     logger.py:67
+[05:56:01] [INFO] Relocated 55984 (8.10%) gaussians                 logger.py:67
+           [INFO] Added 34564 (5.00%) gaussians                     logger.py:67
+[05:56:05] [INFO] Relocated 58873 (8.11%) gaussians                 logger.py:67
+           [INFO] Added 36292 (5.00%) gaussians                     logger.py:67
+[05:56:08] [INFO] Relocated 61014 (8.01%) gaussians                 logger.py:67
+           [INFO] Added 38107 (5.00%) gaussians                     logger.py:67
+[05:56:12] [INFO] Relocated 64588 (8.07%) gaussians                 logger.py:67
+           [INFO] Added 40012 (5.00%) gaussians                     logger.py:67
+[05:56:16] [INFO] Relocated 69536 (8.28%) gaussians                 logger.py:67
+           [INFO] Added 42013 (5.00%) gaussians                     logger.py:67
+[05:56:21] [INFO] Relocated 70247 (7.96%) gaussians                 logger.py:67
+           [INFO] Added 44113 (5.00%) gaussians                     logger.py:67
+[05:56:25] [INFO] Relocated 75511 (8.15%) gaussians                 logger.py:67
+           [INFO] Added 46319 (5.00%) gaussians                     logger.py:67
+[05:56:29] [INFO] Relocated 79083 (8.13%) gaussians                 logger.py:67
+           [INFO] Added 27289 (2.81%) gaussians                     logger.py:67
+[05:56:34] [INFO] Relocated 77129 (7.71%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:56:38] [INFO] Relocated 68080 (6.81%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:56:43] [INFO] Relocated 62872 (6.29%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:56:47] [INFO] Relocated 59796 (5.98%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:56:51] [INFO] Relocated 56611 (5.66%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:56:55] [INFO] Relocated 56014 (5.60%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:56:59] [INFO] Relocated 54083 (5.41%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:57:04] [INFO] Relocated 52565 (5.26%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:57:08] [INFO] Relocated 52073 (5.21%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:57:12] [INFO] Relocated 52156 (5.22%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:57:16] [INFO] Relocated 51546 (5.15%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:57:20] [INFO] Relocated 50689 (5.07%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:57:24] [INFO] Relocated 50394 (5.04%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:57:29] [INFO] Relocated 50887 (5.09%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:57:33] [INFO] Relocated 48985 (4.90%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:57:37] [INFO] Relocated 49423 (4.94%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:57:41] [INFO] Relocated 48501 (4.85%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:57:45] [INFO] Relocated 48263 (4.83%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:57:49] [INFO] Relocated 48707 (4.87%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:57:53] [INFO] Relocated 49751 (4.98%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:57:58] [INFO] Relocated 49711 (4.97%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:58:02] [INFO] Relocated 49801 (4.98%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:58:06] [INFO] Relocated 49937 (4.99%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:58:10] [INFO] Relocated 50333 (5.03%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:58:14] [INFO] Relocated 50695 (5.07%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:58:19] [INFO] Relocated 50419 (5.04%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:58:23] [INFO] Relocated 50809 (5.08%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:58:27] [INFO] Relocated 50195 (5.02%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:58:31] [INFO] Relocated 49120 (4.91%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:58:36] [INFO] Relocated 50507 (5.05%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:58:40] [INFO] Relocated 50388 (5.04%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:58:44] [INFO] Relocated 50947 (5.09%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:58:48] [INFO] Relocated 51022 (5.10%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:58:53] [INFO] Relocated 50493 (5.05%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:58:57] [INFO] Relocated 51258 (5.13%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:59:01] [INFO] Relocated 51571 (5.16%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:59:05] [INFO] Relocated 52007 (5.20%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:59:10] [INFO] Relocated 52627 (5.26%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:59:14] [INFO] Relocated 52029 (5.20%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:59:18] [INFO] Relocated 52737 (5.27%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:59:22] [INFO] Relocated 52330 (5.23%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:59:27] [INFO] Relocated 51088 (5.11%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:59:31] [INFO] Relocated 52037 (5.20%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:59:35] [INFO] Relocated 52643 (5.26%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:59:40] [INFO] Relocated 52063 (5.21%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:59:44] [INFO] Relocated 51837 (5.18%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:59:48] [INFO] Relocated 52572 (5.26%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:59:53] [INFO] Relocated 50450 (5.04%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[05:59:57] [INFO] Relocated 51505 (5.15%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:00:01] [INFO] Relocated 51096 (5.11%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:00:06] [INFO] Relocated 50893 (5.09%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:00:10] [INFO] Relocated 50821 (5.08%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:00:14] [INFO] Relocated 51488 (5.15%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:00:19] [INFO] Relocated 51888 (5.19%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:00:23] [INFO] Relocated 51423 (5.14%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:00:28] [INFO] Relocated 53307 (5.33%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:00:32] [INFO] Relocated 54559 (5.46%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:00:36] [INFO] Relocated 52674 (5.27%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:00:41] [INFO] Relocated 53225 (5.32%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:00:45] [INFO] Relocated 52401 (5.24%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:00:50] [INFO] Relocated 51291 (5.13%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:00:54] [INFO] Relocated 50924 (5.09%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:00:58] [INFO] Relocated 51083 (5.11%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:01:03] [INFO] Relocated 50802 (5.08%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:01:07] [INFO] Relocated 51911 (5.19%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:01:12] [INFO] Relocated 51918 (5.19%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:01:16] [INFO] Relocated 50873 (5.09%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:01:21] [INFO] Relocated 49868 (4.99%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:01:25] [INFO] Relocated 49488 (4.95%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:01:30] [INFO] Relocated 51065 (5.11%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:01:34] [INFO] Relocated 50198 (5.02%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:01:38] [INFO] Relocated 50635 (5.06%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:01:43] [INFO] Relocated 49918 (4.99%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:01:47] [INFO] Relocated 49254 (4.93%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:01:52] [INFO] Relocated 47396 (4.74%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:01:56] [INFO] Relocated 47589 (4.76%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:02:01] [INFO] Relocated 48530 (4.85%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:02:06] [INFO] Relocated 49758 (4.98%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:02:10] [INFO] Relocated 49131 (4.91%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:02:15] [INFO] Relocated 48201 (4.82%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:02:19] [INFO] Relocated 48624 (4.86%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:02:24] [INFO] Relocated 48939 (4.89%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:02:28] [INFO] Relocated 51166 (5.12%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:02:33] [INFO] Relocated 47756 (4.78%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:02:37] [INFO] Relocated 47554 (4.76%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:02:42] [INFO] Relocated 54326 (5.43%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:02:46] [INFO] Relocated 57108 (5.71%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:02:50] [INFO] Relocated 57920 (5.79%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:02:55] [INFO] Relocated 57692 (5.77%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:02:59] [INFO] Relocated 57319 (5.73%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:03:03] [INFO] Relocated 57672 (5.77%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:03:08] [INFO] Relocated 55544 (5.55%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:03:12] [INFO] Relocated 55739 (5.57%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:03:17] [INFO] Relocated 55170 (5.52%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:03:21] [INFO] Relocated 53371 (5.34%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:03:25] [INFO] Relocated 53788 (5.38%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:03:30] [INFO] Relocated 53649 (5.36%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:03:34] [INFO] Relocated 52817 (5.28%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:03:39] [INFO] Relocated 53034 (5.30%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:03:43] [INFO] Relocated 52499 (5.25%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:03:48] [INFO] Relocated 53121 (5.31%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:03:52] [INFO] Relocated 51853 (5.19%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:03:56] [INFO] Relocated 51186 (5.12%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:04:01] [INFO] Relocated 50580 (5.06%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:04:05] [INFO] Relocated 50845 (5.08%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:04:10] [INFO] Relocated 51532 (5.15%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:04:14] [INFO] Relocated 50151 (5.02%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:04:19] [INFO] Relocated 50283 (5.03%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:04:23] [INFO] Relocated 50838 (5.08%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:04:28] [INFO] Relocated 50890 (5.09%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:04:32] [INFO] Relocated 50858 (5.09%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:04:37] [INFO] Relocated 50090 (5.01%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:04:41] [INFO] Relocated 50362 (5.04%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:04:46] [INFO] Relocated 50634 (5.06%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:04:50] [INFO] Relocated 49643 (4.96%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:04:55] [INFO] Relocated 49455 (4.95%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:04:59] [INFO] Relocated 49040 (4.90%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:05:04] [INFO] Relocated 48809 (4.88%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:05:08] [INFO] Relocated 47709 (4.77%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:05:13] [INFO] Relocated 47505 (4.75%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:05:18] [INFO] Relocated 47843 (4.78%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:05:22] [INFO] Relocated 48122 (4.81%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:05:27] [INFO] Relocated 48268 (4.83%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:05:31] [INFO] Relocated 48078 (4.81%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:05:36] [INFO] Relocated 47500 (4.75%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:05:40] [INFO] Relocated 46479 (4.65%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:05:45] [INFO] Relocated 46130 (4.61%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:05:49] [INFO] Relocated 46238 (4.62%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:05:54] [INFO] Relocated 45591 (4.56%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:05:58] [INFO] Relocated 45077 (4.51%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:06:03] [INFO] Relocated 46168 (4.62%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:06:08] [INFO] Relocated 45833 (4.58%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:06:12] [INFO] Relocated 44587 (4.46%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:06:17] [INFO] Relocated 45423 (4.54%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:06:21] [INFO] Relocated 44784 (4.48%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:06:26] [INFO] Relocated 43870 (4.39%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:06:30] [INFO] Relocated 44940 (4.49%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:06:35] [INFO] Relocated 44942 (4.49%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:06:39] [INFO] Relocated 43721 (4.37%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:06:44] [INFO] Relocated 42767 (4.28%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:06:48] [INFO] Relocated 43238 (4.32%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:06:53] [INFO] Relocated 42574 (4.26%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:06:58] [INFO] Relocated 42937 (4.29%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:07:02] [INFO] Relocated 42819 (4.28%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:07:07] [INFO] Relocated 42954 (4.30%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:07:11] [INFO] Relocated 43311 (4.33%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:07:16] [INFO] Relocated 42797 (4.28%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:07:20] [INFO] Relocated 43480 (4.35%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:07:25] [INFO] Relocated 43086 (4.31%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:07:30] [INFO] Relocated 43038 (4.30%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:07:34] [INFO] Relocated 41292 (4.13%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:07:39] [INFO] Relocated 41250 (4.12%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:07:43] [INFO] Relocated 40011 (4.00%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:07:48] [INFO] Relocated 40882 (4.09%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:07:52] [INFO] Relocated 41188 (4.12%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:07:57] [INFO] Relocated 40781 (4.08%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:08:02] [INFO] Relocated 40855 (4.09%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:08:06] [INFO] Relocated 40727 (4.07%) gaussians                 logger.py:67
+           [INFO] Added 0 (0.00%) gaussians                         logger.py:67
+[06:11:13] [INFO] 💾 Saved checkpoint to:                           logger.py:67
+           "/home/ray/default/runs/data2_roomimages_3dgut_mcmc/room             
+           images_colmap_ready-2303_055328/ours_30000/ckpt_30000.pt             
+           "                                                                    
+
+                 🎊 Training Statistics                 
+┏━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┓
+┃ n_steps ┃ n_epochs ┃ training_time ┃ iteration_speed ┃
+┡━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━┩
+│ 30000   │ 2728     │ 1064.82 s     │ 28.17 it/s      │
+└─────────┴──────────┴───────────────┴─────────────────┘
+─────────────────────────────── Exporting Models ───────────────────────────────
+[06:11:14] [INFO] 💾 Saved checkpoint to:                           logger.py:67
+           "/home/ray/default/runs/data2_roomimages_3dgut_mcmc/room             
+           images_colmap_ready-2303_055328/ckpt_last.pt"                        
+──────────────────────────── Evaluation on Test Set ────────────────────────────
+           [INFO] 📷 EXIF: No exposure data found in 13 images      logger.py:67
+Load Dataset (val) ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% :: 🕒 Elapsed 0:00:00
+
+[06:11:16] [INFO] Frame 0, PSNR: 14.56546401977539                  logger.py:67
+[06:11:17] [INFO] Frame 1, PSNR: 19.569059371948242                 logger.py:67
+
+           [INFO] 📄 Metrics saved to:                              logger.py:67
+           /home/ray/default/runs/data2_roomimages_3dgut_mcmc/roomi             
+           mages_colmap_ready-2303_055328/metrics.json                          
+                          ⭐ Test Metrics - Step 30000                          
+┏━━━━━━━━━┳━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━━━━┳━━━━━━━┓
+┃ mean_p… ┃ mean_s… ┃ mean_lp… ┃ mean_cc_p… ┃ mean_cc_s… ┃ mean_cc_lp… ┃ std_… ┃
+┡━━━━━━━━━╇━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━━━━╇━━━━━━━┩
+│ 17.067  │ 0.669   │ 0.446    │ 15.557     │ 0.587      │ 0.489       │ 2.502 │
+└─────────┴─────────┴──────────┴────────────┴────────────┴─────────────┴───────┘
+           [INFO] 🥳 Training Complete.                             logger.py:67
